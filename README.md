@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm [Fady G] 👋
 
-<!--
-**fady-secdev/fady-secdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Analyst & Python Developer** — I help businesses 
+identify security gaps before attackers do.
 
-Here are some ideas to get you started:
+### What I do
+- 🔍 **Web Security Audits** — header analysis, CVE detection, 
+  misconfiguration reports
+- 🌐 **OSINT & Attack Surface Mapping** — subdomain enumeration, 
+  exposed assets, credential leaks
+- 🐍 **Python Automation** — custom recon tooling, security 
+  workflow automation, API integrations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech stack
+`Kali Linux` · `Python` · `Bash` · `Nuclei` · `Nmap` · `Burp Suite` 
+· `Shodan` · `Docker` · `Git`
+
+### Get in touch
+- 💼 Available for freelance projects (EN / ES)
+
+---
+*"Security isn't a product, it's a process."*
